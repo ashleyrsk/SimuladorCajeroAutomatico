@@ -1,19 +1,21 @@
 
-# ATM Simulator 
 
-Este proyecto consiste en un simulador de cajero automático (ATM) desarrollado en Python. Permite al usuario interactuar con su saldo inicial mediante una interfaz de consola, limitando la sesión a un número específico de operaciones definidas al inicio.
+# ATM Simulator PythonDescription
+This project is a Python-based ATM simulator that allows users to manage a bank account through a console interface. It features balance tracking, fund validation, and a session limit based on a pre-defined number of operations.
 
 ## How it works
 
-   1. Configuración inicial: El programa establece un saldo de 1000 y solicita al usuario el número máximo de operaciones a realizar.
-   2. Menú interactivo: Se despliega un menú con opciones para consultar saldo, retirar dinero, depositar o salir.
-   3. Validación de datos: El sistema verifica que los retiros no excedan el saldo disponible y que los montos (depósitos/retiros) sean mayores a cero.
-   4. Ciclo de control: El programa se ejecuta repetidamente hasta que se alcanza el límite de operaciones o el usuario decide salir manualmente. 
+   1. Initialization: The script sets a starting balance of 1000 and asks the user to input the maximum number of operations for the session.
+   2. Main Menu: A loop displays a menu with four options: check balance, withdraw money, deposit money, or exit.
+   3. Transaction Processing:
+* Withdrawals: The system checks if the amount is positive and if there are sufficient funds available.
+* Deposits: The system ensures the amount is greater than zero before updating the balance.
+   4. Session Termination: The program ends automatically when the operation limit is reached or if the user selects the exit option.
 
 ## Status
 
-Completed: El script es funcional y cuenta con manejo de errores básico para entradas numéricas y validación de fondos.
+Completed: The code is functional, handles basic logical errors (like negative amounts or over-drafting), and provides real-time balance updates.
 
-¿Te gustaría que le agregue una sección de ejemplos de uso o alguna mejora en la validación de errores?
+
 
 
